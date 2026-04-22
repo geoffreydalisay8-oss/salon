@@ -1,0 +1,87 @@
+/* Container Spacing */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 15px;
+}
+
+/* Heading Style */
+h2 {
+    color: #1e293b;
+    font-weight: 700;
+    font-size: 1.75rem;
+}
+
+/* Add New Booking Button Override */
+.btn-primary {
+    background-color: #4f46e5 !important;
+    border-color: #4f46e5 !important;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #4338ca !important;
+    transform: translateY(-1px);
+}
+
+/* Modernizing the Bootstrap Table */
+.table {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden; /* Ensures corners are rounded */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: none !important;
+    margin-top: 1rem;
+}
+
+/* Header Styling (Overrides .table-dark) */
+.table-dark {
+    background-color: #f8fafc !important; /* Light grey instead of dark for a cleaner look */
+}
+
+.table-dark th {
+    color: #64748b !important;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    padding: 1.25rem;
+    border: none;
+}
+
+/* Table Body Styling */
+.table tbody td {
+    padding: 1.25rem;
+    vertical-align: middle;
+    color: #475569;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* Striped Effect alternative (Subtle hover) */
+.table tbody tr:hover {
+    background-color: #f1f5f9;
+    transition: background-color 0.2s ease;
+}
+
+/* "Mark Paid" Button Styling */
+.btn-outline-danger {
+    color: #ef4444 !important;
+    border-color: #fee2e2 !important;
+    background-color: #fef2f2 !important;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 0.4rem 0.8rem;
+}
+
+.btn-outline-danger:hover {
+    background-color: #ef4444 !important;
+    color: white !important;
+    border-color: #ef4444 !important;
+}
+
+/* Remove borders from table-bordered to keep it modern */
+.table-bordered td, .table-bordered th {
+    border: none;
+}
