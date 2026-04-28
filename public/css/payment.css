@@ -28,11 +28,15 @@ h2 {
     overflow: hidden;
 }
 
-/* Table Design */
 .table {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden; /* Ensures corners are rounded */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border: none !important;
+    margin-top: 1rem;
     width: 100%;
-    border-collapse: collapse;
-    margin-bottom: 0;
+    
 }
 
 .table thead {

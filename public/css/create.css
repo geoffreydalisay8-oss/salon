@@ -1,0 +1,144 @@
+/* Container: Centering the form card */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+    width: 100%; /* Changed from 1000% to 100% */
+    min-height: 100vh;
+    background-color: #f8f9fa;
+}
+
+/* The Card Wrapper */
+.product-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eef0f2;
+    width: 100%;
+    max-width: 650px; /* This gives it that "larger" look you wanted */
+}
+
+/* Header Styling */
+h2 {
+    color: #324a5e;
+    font-size: 26px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+/* Inputs, Selects, and Date Pickers */
+input[type="text"], 
+input[type="number"],
+input[type="datetime-local"],
+select, 
+textarea {
+    width: 100%;
+    padding: 12px 15px; /* Increased padding for a larger feel */
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: white;
+    transition: border-color 0.2s ease;
+}
+
+input:focus, select:focus {
+    border-color: #43a0e3;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(67, 160, 227, 0.1);
+}
+
+/* The Action Button */
+.btn-save {
+    background-color: #43a0e3; 
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%; /* Full width button looks best on this card size */
+    transition: background-color 0.2s ease;
+}
+
+.btn-save:hover {
+    background-color: #3586be;
+}
+
+/* Back Link */
+.back-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.back-link a {
+    text-decoration: none;
+    color: #6c757d;
+    font-size: 14px;
+}
+
+.back-link a:hover {
+    text-decoration: underline;
+}
+
+/* Container to align them side-by-side */
+.button-group {
+    display: flex;
+    gap: 15px; /* Space between buttons */
+    margin-top: 25px;
+    width: 100%;
+}
+
+/* Base style for both Save and Cancel */
+.btn-save, .btn-cancel {
+    flex: 1; /* Makes them equal width */
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    text-align: center;
+    text-decoration: none; /* Removes underline from Cancel link */
+    transition: 0.2s ease;
+    cursor: pointer;
+    display: block;
+}
+
+/* Specific colors for Save */
+.btn-save {
+    background-color: #43a0e3;
+    color: white;
+    border: none;
+}
+
+.btn-save:hover {
+    background-color: #3586be;
+}
+
+/* Specific colors for Cancel (Greyish to look like a secondary action) */
+.btn-cancel {
+    background-color: #f1f5f9;
+    color: #64748b;
+    border: 1px solid #e2e8f0;
+}
+
+.btn-cancel:hover {
+    background-color: #e2e8f0;
+    color: #475569;
+}

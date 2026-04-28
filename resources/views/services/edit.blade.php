@@ -4,7 +4,7 @@
 <link rel="stylesheet" href="{{ asset('css/edit.css') }}">
 <div class="container">
     <div class="service-card">
-        <h1>Edit Rice Details</h1>
+        <h1>Edit Service Details</h1>
 
         <form action="/services/update/{{ $serv->id }}" method="POST" class="service-form">
             @csrf
@@ -19,10 +19,18 @@
             </div>
 
             <div class="form-group">
-                <label>Duration:</label>
-                <input type="number" name="duration" value="{{ $serv->duration }}" required>
+                <label for="duration">Duration:</label>
+                <select name="duration" id="duration" class="w-full border-gray-300 rounded" required>
+                    <option value="" disabled selected>Select duration</option>
+                    <option value="15">15 mins</option>
+                    <option value="30">30 mins</option>
+                    <option value="45">45 mins</option>
+                    <option value="60">1 hour</option>
+                    <option value="90">1.5 hours</option>
+                    <option value="120">2 hours</option>
+                    <option value="180">3 hours</option>
+                </select>
             </div>
-
                 <div class="form-group">
                 <div class="form-group">
             <label>Description:</label>
